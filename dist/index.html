@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>He-Man | Eternia Animated Portal</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="scanlines"></div>
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Voltar ao inicio">
+        <span class="brand-mark">⚔</span>
+        <span>Mestres do Universo</span>
+      </a>
+      <nav class="nav">
+        <a href="#historia">História</a>
+        <a href="#galeria">Personagens</a>
+        <a href="#gifs">Gifs</a>
+      </nav>
+      <button
+        class="sound-toggle"
+        type="button"
+        data-sound
+        aria-label="Ativar som dos botoes"
+      >
+        <span></span>
+      </button>
+    </header>
+
+    <main id="inicio">
+      <section class="hero section-band">
+        <div class="hero-art" aria-hidden="true">
+          <img class="castle" src="public/img/castle-grayskull.svg" alt="" />
+          <img class="sword" src="public/img/power-sword.svg" alt="" />
+          <span class="bolt bolt-a"></span>
+          <span class="bolt bolt-b"></span>
+          <span class="orb orb-a"></span>
+          <span class="orb orb-b"></span>
+        </div>
+
+        <div class="hero-copy">
+          <p class="eyebrow">Desenho clássico • fantasia • ação</p>
+          <h1>He-Man</h1>
+          <p class="hero-text">
+            Uma homenagem visual, offline e animada ao campeão de Eternia, ao
+            Castelo de Grayskull e aos personagens que marcaram a era dos
+            desenhos de aventura dos anos 80.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#galeria" data-click>Ver galeria</a>
+            <a class="btn ghost" href="#historia" data-click
+              >Entrar em Eternia</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section id="historia" class="lore section-band">
+        <div class="section-heading">
+          <p class="eyebrow">Ano de lançamento</p>
+          <h2>O desenho que abriu os portões de Eternia</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-card">
+            <span>1983</span>
+            <h3>He-Man and the Masters of the Universe</h3>
+            <p>
+              A série animada clássica estreou em 1983 e apresentou o Príncipe
+              Adam, que se transforma em He-Man ao erguer a Espada do Poder e
+              invocar a força de Grayskull.
+            </p>
+          </article>
+          <article class="timeline-card">
+            <span>130 episódios</span>
+            <h3>Uma aventura serializada</h3>
+            <p>
+              A produção da Filmation ficou conhecida por sua fantasia colorida,
+              vilões teatrais, lições morais no fim dos episódios e ação pensada
+              para o público infantil.
+            </p>
+          </article>
+          <article class="timeline-card">
+            <span>Legado</span>
+            <h3>Brinquedos, quadrinhos e novas séries</h3>
+            <p>
+              O universo cresceu para brinquedos, HQs, especiais, reboots e
+              releituras, mantendo He-Man, Esqueleto e Grayskull como ícones da
+              cultura pop.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="gifs" class="gif-zone section-band">
+        <div class="section-heading">
+          <p class="eyebrow">Movimento cartunesco</p>
+          <h2>Gifs visuais feitos com CSS</h2>
+        </div>
+        <div class="gif-grid" aria-label="Animacoes inspiradas em He-Man">
+          <article class="gif-card">
+            <img
+              class="gif-pixel"
+              src="public/gif/heman-sword.gif"
+              alt="He-Man erguendo a espada do poder"
+            />
+            <h3>Espada do Poder</h3>
+            <p>Luz pulsante, energia e impacto de desenho animado.</p>
+          </article>
+          <article class="gif-card portal-spin">
+            <img
+              class="gif-pixel"
+              src="public/gif/eternia-portal.gif"
+              alt="Portal magico animado"
+            />
+            <h3>Portal de Eternia</h3>
+            <p>Um redemoinho mágico para atravessar reinos.</p>
+          </article>
+          <article class="gif-card battle-shake">
+            <img
+              class="gif-pixel"
+              src="public/gif/battle-clash.gif"
+              alt="Choque de batalha animado"
+            />
+            <h3>Choque de Batalha</h3>
+            <p>Explosão pop, vibração e hover dramático.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="galeria" class="gallery-section section-band">
+        <div class="section-heading">
+          <p class="eyebrow">Galeria de personagens</p>
+          <h2>Heróis, aliados e vilões de Eternia</h2>
+        </div>
+
+        <div class="filters" aria-label="Filtrar personagens">
+          <button
+            class="chip active"
+            type="button"
+            data-filter="all"
+            data-click
+          >
+            Todos
+          </button>
+          <button class="chip" type="button" data-filter="heroi" data-click>
+            Heróis
+          </button>
+          <button class="chip" type="button" data-filter="aliado" data-click>
+            Aliados
+          </button>
+          <button class="chip" type="button" data-filter="vilao" data-click>
+            Vilões
+          </button>
+        </div>
+
+        <div class="character-grid">
+          <article class="character-card" data-kind="heroi">
+            <div class="avatar photo heman">
+              <img src="public/img/characters/heman.jpg" alt="He-Man" />
+            </div>
+            <h3>He-Man</h3>
+            <p>
+              O alter ego heroico do Príncipe Adam, defensor de Eternia e
+              portador da Espada do Poder.
+            </p>
+          </article>
+          <article class="character-card" data-kind="heroi">
+            <div class="avatar photo adam">
+              <img
+                src="public/img/characters/principe-adam.jpg"
+                alt="Principe Adam"
+              />
+            </div>
+            <h3>Príncipe Adam</h3>
+            <p>
+              Herdeiro de Randor e Marlena, parece despreocupado, mas guarda o
+              segredo da transformação em He-Man.
+            </p>
+          </article>
+          <article class="character-card" data-kind="aliado">
+            <div class="avatar photo teela">
+              <img src="public/img/characters/teela.jpg" alt="Teela" />
+            </div>
+            <h3>Teela</h3>
+            <p>
+              Capitã da Guarda Real, guerreira habilidosa e uma das personagens
+              mais corajosas do palácio.
+            </p>
+          </article>
+          <article class="character-card" data-kind="aliado">
+            <div class="avatar photo sorceress">
+              <img
+                src="public/img/characters/feiticeira.jpg"
+                alt="Feiticeira"
+              />
+            </div>
+            <h3>Feiticeira</h3>
+            <p>
+              Guardião mística do Castelo de Grayskull, guia He-Man e protege os
+              segredos do poder ancestral.
+            </p>
+          </article>
+          <article class="character-card" data-kind="aliado">
+            <div class="avatar photo manatarms">
+              <img src="public/img/characters/mentor.jpg" alt="Mentor" />
+            </div>
+            <h3>Mentor</h3>
+            <p>
+              Duncan, o Mestre de Armas, cria armas, veículos e estratégias para
+              a defesa de Eternia.
+            </p>
+          </article>
+          <article class="character-card" data-kind="aliado">
+            <div class="avatar photo orko">
+              <img src="public/img/characters/gorpo.jpg" alt="Gorpo" />
+            </div>
+            <h3>Gorpo</h3>
+            <p>
+              O mago de Trolla traz humor, truques imprevisíveis e uma lealdade
+              enorme aos amigos.
+            </p>
+          </article>
+          <article class="character-card" data-kind="aliado">
+            <div class="avatar photo cringer">
+              <img src="public/img/characters/pacato.jpg" alt="Pacato" />
+            </div>
+            <h3>Pacato</h3>
+            <p>
+              O tigre medroso de Adam se transforma no poderoso Gato Guerreiro
+              quando recebe a energia de Grayskull.
+            </p>
+          </article>
+          <article class="character-card" data-kind="heroi">
+            <div class="avatar photo battlecat">
+              <img
+                src="public/img/characters/gato-guerreiro.jpg"
+                alt="Gato Guerreiro"
+              />
+            </div>
+            <h3>Gato Guerreiro</h3>
+            <p>
+              A montaria blindada de He-Man, feroz em combate e símbolo da
+              coragem despertada.
+            </p>
+          </article>
+          <article class="character-card" data-kind="aliado">
+            <div class="avatar photo ramman">
+              <img src="public/img/characters/ariete.jpg" alt="Ariete" />
+            </div>
+            <h3>Ariete</h3>
+            <p>
+              Herói de armadura resistente, conhecido por ataques de impacto e
+              investidas explosivas.
+            </p>
+          </article>
+          <article class="character-card" data-kind="aliado">
+            <div class="avatar photo stratos">
+              <img src="public/img/characters/stratos.jpg" alt="Stratos" />
+            </div>
+            <h3>Stratos</h3>
+            <p>
+              Líder dos Avions, domina os céus de Eternia com asas, velocidade e
+              visão estratégica.
+            </p>
+          </article>
+          <article class="character-card" data-kind="aliado">
+            <div class="avatar mechaneck"><span>MN</span></div>
+            <h3>Pescoço</h3>
+            <p>
+              Herói com pescoço extensível, excelente para reconhecimento e
+              observação à distância.
+            </p>
+          </article>
+          <article class="character-card" data-kind="aliado">
+            <div class="avatar photo manefaces">
+              <img
+                src="public/img/characters/multifaces.jpg"
+                alt="Multi-Faces"
+              />
+            </div>
+            <h3>Multi-Faces</h3>
+            <p>
+              Ator e guerreiro capaz de alternar rostos e habilidades, indo do
+              humano ao robótico e monstruoso.
+            </p>
+          </article>
+          <article class="character-card" data-kind="vilao">
+            <div class="avatar photo skeletor">
+              <img src="public/img/characters/esqueleto.jpg" alt="Esqueleto" />
+            </div>
+            <h3>Esqueleto</h3>
+            <p>
+              O grande vilão de Eternia, mestre de magia sombria e obcecado pelo
+              poder de Grayskull.
+            </p>
+          </article>
+          <article class="character-card" data-kind="vilao">
+            <div class="avatar photo evillyn">
+              <img src="public/img/characters/maligna.jpg" alt="Maligna" />
+            </div>
+            <h3>Maligna</h3>
+            <p>
+              Feiticeira poderosa, astuta e muitas vezes mais calculista que os
+              próprios planos de Esqueleto.
+            </p>
+          </article>
+          <article class="character-card" data-kind="vilao">
+            <div class="avatar photo beastman">
+              <img
+                src="public/img/characters/homem-fera.webp"
+                alt="Homem-Fera"
+              />
+            </div>
+            <h3>Homem-Fera</h3>
+            <p>
+              Controla criaturas selvagens e serve como força bruta nas
+              investidas contra os heróis.
+            </p>
+          </article>
+          <article class="character-card" data-kind="vilao">
+            <div class="avatar photo mer-man">
+              <img
+                src="public/img/characters/homem-peixe.png"
+                alt="Homem-Peixe"
+              />
+            </div>
+            <h3>Homem-Peixe</h3>
+            <p>
+              Senhor das águas profundas de Eternia, mistura ameaça submarina e
+              presença monstruosa.
+            </p>
+          </article>
+          <article class="character-card" data-kind="vilao">
+            <div class="avatar photo trapjaw">
+              <img src="public/img/characters/mandibula.jpg" alt="Mandibula" />
+            </div>
+            <h3>Mandíbula</h3>
+            <p>
+              Ciborgue com braço modular, troca armas e ferramentas para causar
+              caos em qualquer missão.
+            </p>
+          </article>
+          <article class="character-card" data-kind="vilao">
+            <div class="avatar photo triklops">
+              <img src="public/img/characters/triclops.jpg" alt="Triclops" />
+            </div>
+            <h3>Triclops</h3>
+            <p>
+              Espião e inventor de três olhos, usa tecnologia e visão ampliada
+              para servir às forças do mal.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Web-app offline criado com HTML, CSS e JavaScript local.</p>
+      <a href="#inicio" data-click>Voltar ao topo</a>
+    </footer>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
