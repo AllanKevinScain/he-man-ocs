@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 620" role="img" aria-label="Espada do Poder estilizada">
+  <defs>
+    <linearGradient id="blade" x1="0" x2="1">
+      <stop offset="0" stop-color="#c8f6ff"/>
+      <stop offset=".35" stop-color="#fff"/>
+      <stop offset=".7" stop-color="#45dfff"/>
+      <stop offset="1" stop-color="#1c7ea0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff8e32"/>
+      <stop offset=".45" stop-color="#fff06a"/>
+      <stop offset="1" stop-color="#d04722"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <path d="M90 8 126 420H54L90 8Z" fill="url(#blade)" filter="url(#glow)"/>
+  <path d="M90 42 100 400H80L90 42Z" fill="#fff" opacity=".58"/>
+  <path d="M24 408h132l18 42-48 10-14 128H68L54 460 6 450l18-42Z" fill="url(#gold)" stroke="#fff3c7" stroke-width="8"/>
+  <circle cx="90" cy="446" r="28" fill="#35dcff" stroke="#1d1230" stroke-width="8"/>
+  <path d="M66 584h48l18 28H48l18-28Z" fill="#ff4f91" stroke="#fff3c7" stroke-width="6"/>
+</svg>
